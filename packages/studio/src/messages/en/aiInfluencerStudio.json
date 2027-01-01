@@ -1,0 +1,129 @@
+{
+  "tabs": {
+    "studioNavigation": "Image studio sections",
+    "aiModels": "AI Models",
+    "effects": "Effects",
+    "layers": "Layers Studio",
+    "cinema": "Cinema Studio",
+    "aiInfluencer": "AI Influencer"
+  },
+  "workspace": {
+    "tabs": "Influencer workspace",
+    "history": "History",
+    "builder": "Builder",
+    "howItWorks": "How it works",
+    "historyTitle": "Generated characters",
+    "historyDescription": "AI influencer portraits generated with your custom face, body, and style traits.",
+    "resultCount": "{count} characters",
+    "allFilter": "All",
+    "savedFilter": "Saved",
+    "searchCharacters": "Search traits or prompts",
+    "searchTraits": "Search traits (e.g. Elf, Neon, Prosthetic)",
+    "showGrid": "Show grid",
+    "showList": "Show list",
+    "noHistoryMatches": "No characters match this search.",
+    "noHistoryMatchesDescription": "Try another search query or switch back to All.",
+    "clearFilters": "Clear filters",
+    "startCreating": "Open Builder",
+    "save": "Save",
+    "saved": "Saved",
+    "saveToLibrary": "Save character",
+    "removeFromLibrary": "Remove saved character",
+    "builderHeading": "Character trait studio",
+    "builderSubheading": "Pick visual options across Face, Body, and Style — every selection updates the character prompt.",
+    "previewBadge": "Character rig",
+    "howTitle": "How AI Influencer Studio works",
+    "howDescription": "Design consistent original characters with visual trait controls before rendering high-res portraits.",
+    "steps": [
+      {
+        "title": "Customize face, body & style",
+        "description": "Mix human or sci-fi character types, eyes, skin patterns, limbs, hair, accessories, and rendering style."
+      },
+      {
+        "title": "Fine-tune & shuffle",
+        "description": "Use Shuffle for instant inspiration, click any selected pill to jump to its trait, or append custom prompt details."
+      },
+      {
+        "title": "Generate & save looks",
+        "description": "Render in 3:4, 1:1, 9:16, or 16:9, inspect in full resolution, bookmark favorites, and reuse prompts anytime."
+      }
+    ]
+  },
+  "tooltips": {
+    "characterRig": "Live summary of your active Face, Body, and Style traits. Click Shuffle to randomize or Reset to restore defaults.",
+    "selectedTraits": "Currently active traits sent to generation. Hover a pill to preview its thumbnail or click it to jump to that trait.",
+    "aspectRatio": "Portrait or widescreen framing for the generated character.",
+    "customPrompt": "Optional lighting, wardrobe, pose, or environment details appended to the trait prompt."
+  },
+  "actions": {
+    "copyPrompt": "Copy prompt",
+    "promptCopied": "Prompt copied",
+    "copyImage": "Copy image",
+    "imageCopied": "Image copied",
+    "close": "Close",
+    "delete": "Delete",
+    "confirmDelete": "Confirm"
+  },
+  "builder": {
+    "title": "Builder",
+    "reset": "Reset"
+  },
+  "categoryTabs": {
+    "face": "Face",
+    "body": "Body",
+    "style": "Style"
+  },
+  "subcategories": {
+    "character_type": "Character Type",
+    "gender": "Gender",
+    "ethnicity_origin_base": "Ethnicity / Origin",
+    "eye_color": "Eye Color",
+    "eyes_type": "Eye Type",
+    "eyes_details": "Eye Features",
+    "mouth": "Mouth & Teeth",
+    "ears": "Ears",
+    "horns": "Horns",
+    "skin_conditions": "Skin Conditions",
+    "face_skin_material": "Face Skin Material",
+    "face_surface_pattern": "Skin Pattern",
+    "body_type": "Body Type",
+    "left_arm": "Left Arm",
+    "right_arm": "Right Arm",
+    "left_leg": "Left Leg",
+    "right_leg": "Right Leg",
+    "hair": "Hair / Head Growth",
+    "accessories": "Accessories & Markings",
+    "rendering_style": "Rendering Style"
+  },
+  "toolbar": {
+    "shuffle": "Shuffle",
+    "generate": "Generate Character",
+    "generating": "Generating…"
+  },
+  "preview": {
+    "generating": "Generating your AI influencer…",
+    "emptyTitle": "Your AI influencer lives here.",
+    "emptySubtitleLine1": "Design and build your AI influencer",
+    "emptySubtitleLine2": "from scratch",
+    "save": "Save",
+    "altGenerated": "Generated AI Character"
+  },
+  "tags": {
+    "showMore": "show more",
+    "hide": "hide"
+  },
+  "customPrompt": {
+    "label": "Extra details",
+    "placeholder": "Add extra details… e.g. neon cyberpunk lighting, dramatic shadows"
+  },
+  "gallery": {
+    "title": "Generated",
+    "countSuffix": "characters",
+    "emptyText": "Generated characters\nappear here",
+    "altPrefix": "Character",
+    "download": "Download"
+  },
+  "errors": {
+    "generationFailed": "Generation failed. Please try again."
+  }
+}
